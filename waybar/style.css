@@ -1,0 +1,79 @@
+/* =========================
+    GLOBAL & WINDOW
+   ========================= */
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 10px;
+}
+
+window#waybar {
+    background: transparent;
+    min-height: 22px; 
+}
+
+/* =========================
+    THE PILLS (Standardized)
+   ========================= */
+#network, #bluetooth, #pulseaudio, #battery, #clock, #custom-launcher, #custom-windowtitle{
+    background: #292826;
+    color: #cdd6f4;
+    
+    /* Changed margin to 3px to match workspaces and power */
+    margin: 3px 5px; 
+    /* 2px padding keeps the 10px font centered */
+    padding: 2px 12px; 
+    
+    border-radius: 999px;
+}
+
+#custom-launcher{
+    background: #292826;
+    color: #cdd6f4;
+    
+    /* Changed margin to 3px to match workspaces and power */
+    margin: 3px 5px; 
+    /* 2px padding keeps the 10px font centered */
+    padding: 2px 10px; 
+    
+    border-radius: 999px;
+}
+
+#custom-windowtitle{
+	font-weight:700;
+}
+
+/* =========================
+    WORKSPACES
+   ========================= */
+#workspaces {
+    background: #292826;
+    border-radius: 999px;
+    margin: 3px 0px;
+    padding: 0px 4px; 
+}
+
+#workspaces button {
+    color: #6c7086;
+    font-weight: 700;
+    /* FIX: Set to 2px to match the height of other pills */
+    padding: 2px 8px; 
+    margin: 0px 2px;
+    border-radius: 999px;
+}
+
+#workspaces button.active {
+    background: #dcdadc;
+    color: #111111;
+}
+
+/* =========================
+    POWER BUTTON
+   ========================= */
+#custom-power {
+    background: #1e1e1e;
+    color: #cdd6f4;
+    /* FIX: Match margin and padding to the standard pills */
+    margin: 3px 4px;
+    padding: 2px 10px; 
+    border-radius: 999px;
+}

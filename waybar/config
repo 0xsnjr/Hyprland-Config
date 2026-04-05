@@ -1,0 +1,91 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 22,
+
+  "margin-top": 3,
+  "margin-left": 5,
+  "margin-right": 5,
+
+  "modules-left": [
+    "custom/launcher",
+    "custom/windowtitle"
+  ],
+
+  "modules-center": [
+    "hyprland/workspaces"
+  ],
+
+  "modules-right": [
+    "network",
+    "bluetooth",
+    "pulseaudio",
+    "battery",
+    "clock",
+    "custom/power"
+  ],
+
+  "custom/launcher": {
+    "format": "  ",
+    "on-click": "wofi --show drun",
+    "tooltip": false
+  },
+
+"hyprland/workspaces": {
+    "format": "{icon}",
+    "persistent-workspaces": {
+        "*": [1, 2, 3, 4, 5]
+    }
+},
+"clock": {
+    "format": "{:%I:%M %p}",
+    "tooltip": false
+  },
+
+  "network": {
+    "format-wifi": "   {essid}",
+    "format-ethernet": "󰈀",
+    "format-disconnected": "󰖪",
+    "tooltip": false
+  },
+
+  "bluetooth": {
+    "format": " Not Connected",
+    "format-connected": "",
+    "format-disabled": "",
+    "tooltip": false
+  },
+
+  "pulseaudio": {
+    "format": "   {volume}%",
+    "format-muted": "",
+    "scroll-step": 5
+  },
+
+  "battery": {
+    "format": "{icon} {capacity}%",
+    "format-charging": "  {capacity}%",
+    "format-icons": [
+      "  ",
+      "  ",
+      "  ",
+      "  ",
+      "  "
+    ],
+    "tooltip": false
+  },
+
+  "custom/power": {
+    "format": "  ",
+    "on-click": "~/.config/hypr/power.sh",
+    "tooltip": false
+  },
+
+  "custom/windowtitle" : {
+	"exec": "/home/w4sp/.config/waybar/windowtitle.sh",
+    "interval": 1,
+    "format": "{}",
+    "tooltip": false
+  }
+
+}
