@@ -1,0 +1,17 @@
+/* colors */
+* {
+    /* Base */
+    bg: #1e1e1e;        /* macOS dark background */
+    bg-alt: #ffffff;    /* secondary surface */
+    fg: #f2f2f7;        /* primary text */
+
+    /* Accent (macOS blue) */
+    ac: #CBCBCB;
+
+    /* Semantic colors (muted macOS style) */
+    red: #ff453a;
+    green: #30d158;
+
+    /* Optional extras */
+    highlight: #ffffff;
+}
