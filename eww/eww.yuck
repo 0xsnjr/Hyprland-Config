@@ -1,0 +1,44 @@
+(defpoll time_main :interval "1s"
+  "date '+%H:%M'")
+
+(defpoll ampm :interval "1s"
+  "date '+%p'")
+
+(defpoll date_full :interval "60s"
+  "date '+%A, %d %B'")
+
+(defwidget clock_widget []
+  (box :orientation "vertical" :class "container"
+    :halign "end"
+    :valign "end"
+    :spacing 0
+
+    ;; Time row
+(box :orientation "horizontal"
+:class "time-row"
+  :halign "end"
+  :valign "start"
+  :space-evenly false
+  :spacing 0
+  (label :class "time-main" :text time_main)
+  (label :class "ampm" :text ampm)
+)
+    ;; Date
+    (label :class "date" :text date_full :halign "end")
+  )
+)
+
+(defwindow clock
+  :monitor 0
+  :geometry (geometry 
+    :x "75px" 
+    :y "90px" 
+    :width "400px" 
+    :height "160px"
+    :anchor "bottom right")
+  :stacking "bottom"       ;; Forces the window to the bottom of the stack
+  :wm-ignore true          ;; Prevents the WM from trying to manage/focus it
+  :windowtype "desktop"    ;; Explicitly tells the system this is a desktop widget
+  :focusable false
+  (clock_widget)
+)
