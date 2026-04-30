@@ -1,0 +1,42 @@
+[global]
+### Appearance
+font = Roboto 11
+transparency = 0.9
+
+### Size
+width = 320
+height = (0, 100)   # dynamic height, max 100
+
+### Behavior
+timeout = 5000
+sort = yes
+
+### Positioning (NEW WAY)
+origin = top-right
+offset = (20, 40)
+monitor = 0
+
+### Style
+frame_width = 0
+corner_radius = 10
+
+### Spacing
+padding = 12
+horizontal_padding = 12
+gap_size = 8
+
+
+[urgency_low]
+background = "#0E1010"
+foreground = "#D8DEE9"
+timeout = 3000
+
+[urgency_normal]
+background = "#0E1013"
+foreground = "#ECEFF4"
+timeout = 3000
+
+[urgency_critical]
+background = "#3B1E1E"   # slightly reddish for critical
+foreground = "#ECEFF4"
+timeout = 0   # stays until dismissed
