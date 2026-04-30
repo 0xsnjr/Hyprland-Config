@@ -50,9 +50,9 @@
   },
 
   "bluetooth": {
-    "format": " Not Connected",
-    "format-connected": "",
-    "format-disabled": "",
+    "format": " Disconnected",
+    "format-connected": "  {device_alias}",
+    "format-disabled": "  Disabled",
     "tooltip": false
   },
 
