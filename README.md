@@ -7,9 +7,12 @@ A clean and professional hyprland set up ;).
 ## Configuration Files
 The following configuration files have been provided
 
+- Basic Hyprland Configuration: For wallpaper, basic configuration, shortcuts and more
 - Rofi: For launcher and powermenu
 - Waybar: Panel
-- Basic Hyprland Configuration: For wallpaper, basic configuration, shortcuts and more
+- Dunst: Notification manager
+- Eww: Clock Widget
+
 
 ## Installation
 Just move stuff to the right directories
